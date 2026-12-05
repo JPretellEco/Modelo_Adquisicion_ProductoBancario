@@ -4,58 +4,55 @@
     <img src="https://img.shields.io/badge/CCDS-Project%20template-328F97?logo=cookiecutter" />
 </a>
 
-Desarrolo de una prueba técnica, donde se immplementará todos los conocimientos en Ciencia de Datos & Github.
+Desarrollo de una prueba técnica, donde se implementarán todos los conocimientos en Ciencia de Datos & GitHub.
 
-## Project Organization
+## Organización del Proyecto
 
 ```
-├── LICENSE            <- Open-source license if one is chosen
-├── Makefile           <- Makefile with convenience commands like `make data` or `make train`
-├── README.md          <- The top-level README for developers using this project.
+├── LICENSE            <- Licencia de código abierto (si se elige una)
+├── Makefile           <- Archivo Makefile con comandos útiles como `make data` o `make train`
+├── README.md          <- Archivo README principal para los desarrolladores que usen este proyecto.
 ├── data
-│   ├── external       <- Data from third party sources.
-│   ├── interim        <- Intermediate data that has been transformed.
-│   ├── processed      <- The final, canonical data sets for modeling.
-│   └── raw            <- The original, immutable data dump.
+│   ├── external       <- Datos provenientes de fuentes de terceros.
+│   ├── interim        <- Datos intermedios que han sido transformados.
+│   ├── processed      <- Conjuntos de datos finales y canónicos listos para el modelado.
+│   └── raw            <- Volcado de datos originales e inmutables.
 │
-├── docs               <- A default mkdocs project; see www.mkdocs.org for details
+├── docs               <- Proyecto mkdocs predeterminado; ver www.mkdocs.org para más detalles
 │
-├── models             <- Trained and serialized models, model predictions, or model summaries
+├── models             <- Modelos entrenados y serializados, predicciones o resúmenes de modelos
 │
-├── notebooks          <- Jupyter notebooks. Naming convention is a number (for ordering),
-│                         the creator's initials, and a short `-` delimited description, e.g.
-│                         `1.0-jqp-initial-data-exploration`.
+├── notebooks          <- Jupyter notebooks. La convención de nombres es un número (para ordenar),
+│                         las iniciales del creador y una breve descripción separada por `-`, ej.
+│                         `1.0-jqp-exploracion-inicial-datos`.
 │
-├── pyproject.toml     <- Project configuration file with package metadata for 
-│                         prueba_tecnica_ds and configuration for tools like black
+├── pyproject.toml     <- Archivo de configuración del proyecto con metadatos del paquete para 
+│                         prueba_tecnica_ds y configuración para herramientas como black
 │
-├── references         <- Data dictionaries, manuals, and all other explanatory materials.
+├── references         <- Diccionarios de datos, manuales y cualquier otro material explicativo.
 │
-├── reports            <- Generated analysis as HTML, PDF, LaTeX, etc.
-│   └── figures        <- Generated graphics and figures to be used in reporting
+├── reports            <- Análisis generados en formato HTML, PDF, LaTeX, etc.
+│   └── figures        <- Gráficos y figuras generados para ser utilizados en los reportes
 │
-├── requirements.txt   <- The requirements file for reproducing the analysis environment, e.g.
-│                         generated with `pip freeze > requirements.txt`
+├── requirements.txt   <- Archivo de dependencias para reproducir el entorno de análisis, ej.
+│                         generado con `pip freeze > requirements.txt`
 │
-├── setup.cfg          <- Configuration file for flake8
+├── setup.cfg          <- Archivo de configuración para flake8
 │
-└── prueba_tecnica_ds   <- Source code for use in this project.
+└── prueba_tecnica_ds   <- Código fuente para uso en este proyecto.
     │
-    ├── __init__.py             <- Makes prueba_tecnica_ds a Python module
+    ├── __init__.py             <- Convierte a prueba_tecnica_ds en un módulo de Python
     │
-    ├── config.py               <- Store useful variables and configuration
+    ├── config.py               <- Almacena variables útiles y configuraciones
     │
-    ├── dataset.py              <- Scripts to download or generate data
+    ├── dataset.py              <- Scripts para descargar o generar datos
     │
-    ├── features.py             <- Code to create features for modeling
+    ├── features.py             <- Código para crear características (features) para el modelado
     │
     ├── modeling                
     │   ├── __init__.py 
-    │   ├── predict.py          <- Code to run model inference with trained models          
-    │   └── train.py            <- Code to train models
+    │   ├── predict.py          <- Código para ejecutar inferencias con modelos entrenados          
+    │   └── train.py            <- Código para entrenar modelos
     │
-    └── plots.py                <- Code to create visualizations
+    └── plots.py                <- Código para crear visualizaciones
 ```
-
---------
-
