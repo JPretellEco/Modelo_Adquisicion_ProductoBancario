@@ -1,61 +1,26 @@
-# Prueba_Tecnica_DS
+# Modelo Predictivo de Propensión InstaCash — Banco "X"
 
-<a target="_blank" href="https://cookiecutter-data-science.drivendata.org/">
-    <img src="https://img.shields.io/badge/CCDS-Project%20template-328F97?logo=cookiecutter" />
-</a>
+Pipeline modular de Ciencia de Datos para predecir la propensión de adquisición del producto **InstaCash** (línea paralela de efectivo en tarjeta de crédito sin afectar la línea regular de compras), perfilar los segmentos de mayor conversión y optimizar el retorno comercial (ROI).
 
-Desarrolo de una prueba técnica, donde se immplementará todos los conocimientos en Ciencia de Datos & Github.
+## Estructura del Proyecto
 
-## Project Organization
-
-```
-├── LICENSE            <- Open-source license if one is chosen
-├── Makefile           <- Makefile with convenience commands like `make data` or `make train`
-├── README.md          <- The top-level README for developers using this project.
-├── data
-│   ├── external       <- Data from third party sources.
-│   ├── interim        <- Intermediate data that has been transformed.
-│   ├── processed      <- The final, canonical data sets for modeling.
-│   └── raw            <- The original, immutable data dump.
-│
-├── docs               <- A default mkdocs project; see www.mkdocs.org for details
-│
-├── models             <- Trained and serialized models, model predictions, or model summaries
-│
-├── notebooks          <- Jupyter notebooks. Naming convention is a number (for ordering),
-│                         the creator's initials, and a short `-` delimited description, e.g.
-│                         `1.0-jqp-initial-data-exploration`.
-│
-├── pyproject.toml     <- Project configuration file with package metadata for 
-│                         prueba_tecnica_ds and configuration for tools like black
-│
-├── references         <- Data dictionaries, manuals, and all other explanatory materials.
-│
-├── reports            <- Generated analysis as HTML, PDF, LaTeX, etc.
-│   └── figures        <- Generated graphics and figures to be used in reporting
-│
-├── requirements.txt   <- The requirements file for reproducing the analysis environment, e.g.
-│                         generated with `pip freeze > requirements.txt`
-│
-├── setup.cfg          <- Configuration file for flake8
-│
-└── prueba_tecnica_ds   <- Source code for use in this project.
-    │
-    ├── __init__.py             <- Makes prueba_tecnica_ds a Python module
-    │
-    ├── config.py               <- Store useful variables and configuration
-    │
-    ├── dataset.py              <- Scripts to download or generate data
-    │
-    ├── features.py             <- Code to create features for modeling
-    │
-    ├── modeling                
-    │   ├── __init__.py 
-    │   ├── predict.py          <- Code to run model inference with trained models          
-    │   └── train.py            <- Code to train models
-    │
-    └── plots.py                <- Code to create visualizations
-```
-
---------
-
+```text
+Prueba_Tecnica_Ds/
+├── data/
+│   ├── raw/               <- Colocar aquí: Base InstaCash Original.csv
+│   ├── interim/           <- Datos saneados en formato Parquet
+│   └── processed/         <- Dataset con 51 predictores listos para modelado
+├── models/                <- Artefactos serializados (.joblib) del modelo campeón
+├── notebooks/             <- Notebooks ejecutables de EDA, modelamiento y perfilamiento
+├── prueba_tecnica_ds/     <- Código fuente modular del paquete Python
+│   ├── config.py          <- Rutas centralizadas y parámetros de negocio
+│   ├── dataset.py         <- Ingesta, auditoría de calidad y limpieza
+│   ├── features.py        <- Ingeniería de variables financieras (anti-leakage)
+│   └── modeling/
+│       ├── train.py       <- Entrenamiento, benchmark y validación Out-of-Time
+│       └── predict.py     <- Scoring batch y generación de matriz de deciles
+├── references/            <- Diccionario_Variables.xlsx y enunciado del caso
+├── reports/               <- Tablas de resultados, Excel de ROI, figuras y PPT
+├── Makefile               <- Automatización de comandos del pipeline
+├── pyproject.toml         <- Configuración del paquete Python
+└── requirements.txt       <- Dependencias exactas del entorno
